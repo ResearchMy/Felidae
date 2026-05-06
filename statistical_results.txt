@@ -1,0 +1,9 @@
+Validation Accuracy: 93.22%
+Macro F1-score: 0.93
+Cross-Dataset Accuracy: 96.55%
+95% Confidence Interval: [91.49%, 94.95%]
+p-value: 0.0169
+Mean Accuracy: 93.15%
+Standard Deviation: 0.25
+ROC-AUC: 0.99
+Average Precision: 0.97

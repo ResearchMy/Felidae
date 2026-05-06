@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+     cheetah       0.89      0.97      0.93       160
+      jaguar       0.97      0.94      0.95       130
+        lion       0.92      0.90      0.91       160
+        lynx       0.90      0.82      0.86       160
+        puma       0.84      0.91      0.87       160
+     wildcat       0.94      0.80      0.87        41
